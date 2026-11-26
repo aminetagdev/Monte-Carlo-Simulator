@@ -1,16 +1,14 @@
 # Monte Carlo Probability Simulator
 
-A Python command-line script that runs Monte Carlo simulations across scaling sample sizes (from 100 up to 500,000 trials) to test convergence against theoretical probabilities and export the results to CSV.
+A Python script I built to test probability problems using Monte Carlo simulations. It runs trials from 100 up to 500,000 iterations to see how the experimental results get closer to the theoretical maths values, then saves the output to CSV files.
 
-## Simulations included
-- **Pi Estimation:** Drops random points into a unit square $[0, 1]^2$ and calculates the proportion landing inside the unit quarter-circle ($x^2 + y^2 \le 1$) to approximate $\pi$ and track how percentage error shrinks as $N$ grows.
-- **Monty Hall Problem:** Simulates the classic three-door probability problem to compare empirical win rates when staying vs. switching doors against the theoretical $66.67\%$ win rate.
+## What's in here
+- **Estimating Pi:** Generates random points inside a $1 \times 1$ square and checks how many land inside the quarter-circle ($x^2 + y^2 \le 1$) to approximate $\pi$.
+- **Monty Hall Problem:** Simulates the 3-door game show problem to compare win rates when sticking with your first choice vs. switching doors.
 
 ## How to run it
-Open as a .py file then run:
+Open as a .py file, then run:
 
-```bash
-python monte_carlo.py
-```
+    python monte_carlo.py
 
-Select `1` or `2` when prompted. The script prints a convergence table to the terminal and writes the output data to `pi_convergence.csv` or `monty_hall_results.csv`.
+Pick `1` or `2` in the terminal. It will print a results table and save either `pi_convergence.csv` or `monty_hall_results.csv`.
